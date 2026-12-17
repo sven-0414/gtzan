@@ -26,3 +26,4 @@ wheels/
 .env
 *.log
 best_model.pt
+best_spectrogram.pt
