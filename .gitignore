@@ -25,4 +25,4 @@ wheels/
 # Environment / secrets
 .env
 *.log
-gtzan.ipynb
+best_model.pt
