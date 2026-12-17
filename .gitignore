@@ -25,5 +25,4 @@ wheels/
 # Environment / secrets
 .env
 *.log
-best_model.pt
-best_spectrogram.pt
+best_*.pt
