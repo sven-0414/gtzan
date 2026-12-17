@@ -25,3 +25,4 @@ wheels/
 # Environment / secrets
 .env
 *.log
+gtzan.ipynb
